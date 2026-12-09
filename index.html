@@ -354,6 +354,9 @@ header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; 
 .kicker { font-size: 13px; font-weight: 600; color: var(--red); }
 .about-hero h1 { font-size: clamp(30px, 4.6vw, 46px); letter-spacing: -.015em; max-width: 20ch; }
 .about-hero p { font-size: 17px; color: var(--muted); max-width: 62ch; }
+.role { background: var(--surface-2); border-radius: 14px; padding: clamp(18px, 3vw, 30px); }
+.role .tile-c { background: var(--surface); }
+.role .big { font-size: 34px; }
 .team { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; }
 .team span { color: var(--muted); }
 .asec { display: grid; gap: 18px; scroll-margin-top: 140px; }
@@ -478,10 +481,27 @@ footer button { color: var(--link); font-size: 13px; }
       <div class="about-hero">
         <span class="kicker">Case study · CSE 300 final project, Stony Brook University</span>
         <h1>SeawolfStore: a marketplace where every buyer and seller is a verified student</h1>
-        <p>Students buy and sell dorm goods every semester, but the deals are scattered across group chats and open marketplaces where anyone can post. We proposed a campus-only platform with NetID sign-in, public meetup spots and moderation, and built this prototype to show how it works.</p>
+        <p>Students buy and sell dorm goods every semester, but the deals are scattered across group chats and open marketplaces where anyone can post. We proposed a campus-only platform with NetID sign-in, public meetup spots and moderation. This prototype shows how it would work.</p>
         <div class="team"><b>Diego Cabiya <span>· Intro, legal &amp; safety</span></b><b>Simon Huang <span>· Audience</span></b><b>Rakrita Rao <span>· Funding</span></b><b>Mohamed Mohamed <span>· Marketing</span></b><b>Jiale Zheng <span>· Technical</span></b><b>Daniel Akilov <span>· Competition</span></b></div>
         <div><button class="btn btn-red" type="button" data-go="browse">Open the prototype</button></div>
       </div>
+
+      <section class="asec role" id="my-role">
+        <span class="kicker">My role · Rakrita Rao, funding lead</span>
+        <h2>Making the plan pay for itself</h2>
+        <p>I owned the funding section of the proposal: what SeawolfStore costs to launch, where that money comes from, and how the platform covers its own running costs afterward.</p>
+        <div class="cols3">
+          <div class="tile-c"><span class="big">$2,000</span><h3>Launch budget</h3><p>Itemized every cost, using current published prices where they exist, and sized the ask to cover one-time costs, yearly fees paid up front and three months of bills.</p></div>
+          <div class="tile-c"><span class="big">$1,200 + $800</span><h3>Where the money comes from</h3><p>Split the ask between a USG or Campus Residences grant and a 30 to 45 day crowdfunding campaign.</p></div>
+          <div class="tile-c"><span class="big">64 / mo</span><h3>Breakeven</h3><p>Designed a 5% checkout fee paid by sellers. About two card sales a day covers the $954 a year it costs to run.</p></div>
+        </div>
+        <ul class="bul">
+          <li>Built a two-year forecast: Year 1 ends with $96 in cash after one-time costs, and Year 2 adds $296.</li>
+          <li>Named the assumptions to test in our student survey: a $25 average sale, half of sales paid by card, and 1,000 sales in Year 1, about one for every ten on-campus undergraduates.</li>
+          <li>Planned for seasonality: sales should peak at May move-out and August move-in.</li>
+        </ul>
+        <div><a class="btn btn-red" href="#funding">Try the funding model</a></div>
+      </section>
 
       <section class="asec" id="problem">
         <h2>The problem</h2>
